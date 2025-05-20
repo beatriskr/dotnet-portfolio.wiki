@@ -69,3 +69,33 @@ class Ostrich : Bird { public override void Fly() => throw new Exception(); }
 interface IReadable { void Read(); }
 interface IWritable { void Write(); }
 ```
+
+###🔴 **D – Dependency Inversion Principle**
+> **„Модулите от високо ниво не трябва да зависят от тези от ниско ниво.“**
+
+✔️ Използвай абстракции, а не конкретни реализации. Използвай dependency injection.
+
+✅ Пример:
+```csharp
+public interface IMessageSender
+{
+    void Send(string message);
+}
+
+public class EmailSender : IMessageSender { ... }
+
+public class NotificationService
+{
+    private readonly IMessageSender sender;
+
+    public NotificationService(IMessageSender sender)
+    {
+        this.sender = sender;
+    }
+
+    public void Notify(string message)
+    {
+        sender.Send(message);
+    }
+}
+```
