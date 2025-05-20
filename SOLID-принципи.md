@@ -18,7 +18,6 @@
 
 #### ✅ Пример:
 ```csharp
-// Добре
 public class ReportGenerator
 {
     public void Generate() { ... }
