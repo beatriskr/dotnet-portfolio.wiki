@@ -28,4 +28,21 @@ public class ReportPrinter
 {
     public void Print() { ... }
 }
+```
 
+🔵 O – Open/Closed Principle
+„Софтуерните елементи трябва да са отворени за разширяване, но затворени за промяна.“
+
+✔️ Позволи добавяне на нова функционалност, без да се променя съществуващия код.
+
+✅ Пример:
+csharp
+Copy
+Edit
+public interface IShape
+{
+    double Area();
+}
+
+public class Circle : IShape { ... }
+public class Square : IShape { ... }
