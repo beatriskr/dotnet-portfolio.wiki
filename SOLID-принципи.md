@@ -73,7 +73,7 @@ interface IWritable { void Write(); }
 ### 🔴 **D – Dependency Inversion Principle**
 > **„Модулите от високо ниво не трябва да зависят от тези от ниско ниво.“**
 
-✔️ Използвай абстракции, а не конкретни реализации. Използвай dependency injection.
+✔️ Използвай абстракции, а не конкретни реализации. Използвай **dependency injection.**
 
 ✅ Пример:
 ```csharp
