@@ -107,5 +107,5 @@ public class NotificationService
 <p align="center">
   Изготвено с ❤️ от <strong>Беатрис Крумова</strong><br>
   📚 ЮЗУ "Неофит Рилски" &nbsp;·&nbsp; 2025<br>
-  🔗 <a href="https://github.com/beatriskr/dotnet-portfolio">Виж проекта в GitHub</a>
+  🔗 <a href="https://github.com/beatriskr/dotnet-portfolio">Виж моите проекти в GitHub</a>
 </p>
