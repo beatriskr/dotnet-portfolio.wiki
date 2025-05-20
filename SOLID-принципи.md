@@ -35,10 +35,8 @@ public class ReportPrinter
 
 > **✔️ Позволи добавяне на нова функционалност, без да се променя съществуващия код.
 
-✅ Пример:
-csharp
-Copy
-Edit
+#### ✅ Пример:
+```csharp
 public interface IShape
 {
     double Area();
@@ -46,3 +44,4 @@ public interface IShape
 
 public class Circle : IShape { ... }
 public class Square : IShape { ... }
+```
