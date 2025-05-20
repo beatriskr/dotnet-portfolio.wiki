@@ -44,3 +44,16 @@ public interface IShape
 public class Circle : IShape { ... }
 public class Square : IShape { ... }
 ```
+
+
+###🟣 **L – Liskov Substitution Principle**
+„Обектите от подкласовете трябва да могат да заместят обектите от базовия клас без проблеми.“
+
+✔️ Наследниците не трябва да нарушават очакваното поведение.
+
+❌ Лош пример:
+csharp
+Copy
+Edit
+class Bird { public virtual void Fly() { } }
+class Ostrich : Bird { public override void Fly() => throw new Exception(); }
