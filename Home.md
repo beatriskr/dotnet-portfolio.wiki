@@ -1,8 +1,13 @@
-<h1 align="center">
+
 
 <p align="center">
   <img src="https://jobspace.bg/company-files/11/177905061520210611114756.png" alt=".NET Logo" width="400">
 </p>
+
+
+<h1 align="center">
+
+
 
   <img src="https://img.icons8.com/fluency/48/c-sharp-logo.png" width="40"/>
   Добри практики в C#
