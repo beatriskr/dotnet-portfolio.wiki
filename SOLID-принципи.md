@@ -46,7 +46,7 @@ public class Square : IShape { ... }
 ```
 
 
-###🟣 **L – Liskov Substitution Principle**
+### 🟣 **L – Liskov Substitution Principle**
 > **„Обектите от подкласовете трябва да могат да заместят обектите от базовия клас без проблеми.“**
 
 ✔️ Наследниците не трябва да нарушават очакваното поведение.
