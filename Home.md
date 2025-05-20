@@ -7,6 +7,13 @@
   <em>Наръчник за качествен и поддържаем код с фокус върху <strong>чистота</strong>, <strong>четимост</strong> и <strong>структура</strong>.</em>
 </p>
 
+
+<p align="center">
+  <img src="https://jobspace.bg/company-files/11/177905061520210611114756.png" alt=".NET Logo" width="400">
+</p>
+
+
+
 <hr>
 
 
