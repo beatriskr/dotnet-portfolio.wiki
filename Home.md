@@ -1,15 +1,15 @@
 <h1 align="center">
+
+<p align="center">
+  <img src="https://jobspace.bg/company-files/11/177905061520210611114756.png" alt=".NET Logo" width="400">
+</p>
+
   <img src="https://img.icons8.com/fluency/48/c-sharp-logo.png" width="40"/>
   Добри практики в C#
 </h1>
 
 <p align="center">
   <em>Наръчник за качествен и поддържаем код с фокус върху <strong>чистота</strong>, <strong>четимост</strong> и <strong>структура</strong>.</em>
-</p>
-
-
-<p align="center">
-  <img src="https://jobspace.bg/company-files/11/177905061520210611114756.png" alt=".NET Logo" width="400">
 </p>
 
 
