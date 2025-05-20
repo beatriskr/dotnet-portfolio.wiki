@@ -99,3 +99,5 @@ public class NotificationService
     }
 }
 ```
+
+<p align="center"> 🧠 <em>Следването на SOLID принципите води до по-гъвкав, устойчив и професионален код.</em> </p> ```
