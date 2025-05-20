@@ -101,3 +101,11 @@ public class NotificationService
 ```
 
 <p align="center"> 🧠 <em>Следването на SOLID принципите води до по-гъвкав, устойчив и професионален код.</em> </p> ```
+
+---
+
+<p align="center">
+  Изготвено с ❤️ от <strong>Беатрис Крумова</strong><br>
+  📚 ЮЗУ "Неофит Рилски" &nbsp;·&nbsp; 2025<br>
+  🔗 <a href="https://github.com/beatriskr/dotnet-portfolio">Виж проекта в GitHub</a>
+</p>
