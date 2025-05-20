@@ -70,7 +70,7 @@ interface IReadable { void Read(); }
 interface IWritable { void Write(); }
 ```
 
-###🔴 **D – Dependency Inversion Principle**
+### 🔴 **D – Dependency Inversion Principle**
 > **„Модулите от високо ниво не трябва да зависят от тези от ниско ниво.“**
 
 ✔️ Използвай абстракции, а не конкретни реализации. Използвай dependency injection.
