@@ -56,3 +56,16 @@ public class Square : IShape { ... }
 class Bird { public virtual void Fly() { } }
 class Ostrich : Bird { public override void Fly() => throw new Exception(); }
 ```
+
+
+
+### 🟢 **I – Interface Segregation Principle**
+> **„По-добре е да имаш много малки интерфейси, отколкото един голям.“**
+
+✔️ Клиентите не трябва да бъдат принудени да имплементират ненужни методи.
+
+✅ Пример:
+```csharp
+interface IReadable { void Read(); }
+interface IWritable { void Write(); }
+```
